@@ -1,0 +1,27 @@
+{
+  "_captured_at": "2026-08-17T15:50:00Z",
+  "_captured_run_id": "r_ceeb53240c634c6cad168245c1282257",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote sample (100 rows, 3 columns).",
+    "NOTE: PROC LOGISTIC data=sample",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json",
+    "NOTE: Wrote outroc (100 rows, 19 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 19 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable _SOURCE_ in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable _POS_ in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable _NEG_ in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable _FALPOS_ in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable _FALNEG_ in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

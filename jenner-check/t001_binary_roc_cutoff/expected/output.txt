@@ -1,0 +1,78 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.SAMPLE     
+Response Variable          y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+            Response Profile            
+      Probability modeled is y='1'      
+
+Ordered Value  y         Total Frequency
+-------------  --------  ---------------
+            1  0                      42
+            2  1                      58
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC               138.058                    62.683
+SC                140.664                    67.894
+-2 Log L          136.058                    58.683
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     77.3750         1      <.0001
+Score                49.0722         1      <.0001
+Wald                 19.8473         1      <.0001
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    0.1804          0.3263           0.3056      0.5804
+x                 1    2.3823          0.5347          19.8473      <.0001
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+x                 10.829         3.797        30.887
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.0  Somers' D     0.901
+Percent Discordant       5.0  Gamma         0.901
+Percent Tied             0.0  Tau-a         0.443
+Pairs                   2436  c             0.950
+
+                                           ROC Association Statistics                                            
+
+ROC Model  Mann-Whitney Area  Standard Error  95% Wald CL Lower  95% Wald CL Upper  Somers' D     Gamma     Tau-a
+---------  -----------------  --------------  -----------------  -----------------  ---------  --------  --------
+Model                 0.9503          0.0230             0.9053             0.9953     0.9007    0.9007    0.4432
+
+
+  Obs   i             x  y  level      prob        se  selcl  seucl        sp  splcl  spucl  acc  acclcl  accucl    youden      distance           auc       auclcl        aucucl
+-----  --  ------------  -  -----  --------  --------  -----  -----  --------  -----  -----  ---  ------  ------  --------  ------------  ------------  -----------  ------------
+    1  90  0.3689403532  1      1  0.742553  0.827586      .      .   0.97619      .      .    .       .       .  0.803776  0.1740502901  0.9503284072  0.905344164  0.9953126505
+    2  74  0.1748350755  1      1   0.64494  0.844828      .      .  0.952381      .      .    .       .       .  0.797209  0.1623142592  0.9503284072  0.905344164  0.9953126505
+    3  66  0.3791947946  1      1  0.747195  0.810345      .      .   0.97619      .      .    .       .       .  0.786535  0.1911437551  0.9503284072  0.905344164  0.9953126505
+    4  32  0.0641119178  1      1  0.582513   0.87931      .      .  0.904762      .      .    .       .       .  0.784072  0.1537411875  0.9503284072  0.905344164  0.9953126505
+    5   1  0.2416587895  0      1  0.680498  0.827586      .      .  0.952381      .      .    .       .       .  0.779967  0.1788691045  0.9503284072  0.905344164  0.9953126505
+
+... 95 more observations (showing 5 of 100)
+

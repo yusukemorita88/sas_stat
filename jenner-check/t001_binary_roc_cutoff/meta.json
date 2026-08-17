@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_binary_roc_cutoff",
+  "source_file": "binary_roc_cutoff.sas",
+  "source_blob_sha": "a52ce6945379d5ac11618eaf34b3e01348986920",
+  "source_commit": "da7dc8aa41b95ff7141ea559d7884be3d138a48f",
+  "notes": "Byte-identical copy: defines %rocCut (ROC-based optimal cutoff selection via PROC LOGISTIC + Youden/distance ranking) and runs it against the script's own streaminit(130301)-seeded synthetic logistic sample -- fully self-contained, no edits needed. exit_code=1 is expected: Jenner's warning-severity run maps to OS exit status 1 (confirmed not a bug), driven by benign DROP-list warnings on ROC association columns that are also unreferenced in real SAS."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ordinal_logistic",
+  "source_file": "ordinal_logistic.sas",
+  "source_blob_sha": "30720110ff4f7cf1bfd4d27d6f32d0aa5fe2f753",
+  "source_commit": "da7dc8aa41b95ff7141ea559d7884be3d138a48f",
+  "notes": "Byte-identical copy: proportional-odds ordinal PROC LOGISTIC on a small frequency-weighted (grp x score x count) table with the P group as the CLASS reference level. Fully self-contained inline cards data, no edits needed. Clean pass, exit_code=0, no warnings."
+}
