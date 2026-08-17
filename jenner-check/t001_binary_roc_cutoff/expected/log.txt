@@ -1,0 +1,93 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sample
+
+
+NOTE: Wrote sample (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=sample
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset _outp written with 100 observations.
+NOTE: OUTROC dataset _rocdat written with 101 points.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC SORT data=_outp
+
+NOTE: Read 100 rows from _outp.
+NOTE: Wrote _outp (100 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=_rocdat
+
+NOTE: Read 100 rows from _rocdat.
+NOTE: Wrote _rocdat (100 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _outp
+
+
+NOTE: Read 100 rows from _outp.
+NOTE: Wrote _outp (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _rocdat
+
+
+NOTE: Read 100 rows from _rocdat.
+NOTE: Wrote _rocdat (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _rocdat
+
+NOTE: Stream 1 processed 100 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 100 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote _rocdat (101 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA outroc
+
+WARNING: The variable _SOURCE_ in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable _POS_ in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable _NEG_ in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable _FALPOS_ in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable _FALNEG_ in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 100 rows from _rocdat.
+NOTE: Wrote outroc (100 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=outroc
+
+NOTE: Read 100 rows from outroc.
+NOTE: Wrote outroc (100 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_ceeb53240c634c6cad168245c1282257/work/0fe35b57-5b08-402b-9d24-9b13e3910efc
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    OUTROC                           DATA
+       2    SAMPLE                           DATA
+       3    _AUC                             DATA
+       4    _OUTP                            DATA
+       5    _ROCDAT                          DATA
+
+NOTE: Deleting _ROCDAT (memtype=DATA).
+NOTE: Deleting _OUTP (memtype=DATA).
+NOTE: Deleting _AUC (memtype=DATA).
+NOTE: 3 dataset(s) deleted.
+NOTE: PROC PRINT data=outroc
+
+NOTE: PROC PRINT completed: 5 observations printed, 19 variables

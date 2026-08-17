@@ -1,0 +1,49 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TEST       
+Response Variable          score           
+Number of Response Levels  7               
+Frequency Variable         count           
+Model                      cumulative logit
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        14
+Number of Observations Used        14
+
+            Response Profile            
+
+Ordered Value  score     Total Frequency
+-------------  --------  ---------------
+            1  0                      46
+            2  1                      44
+            3  2                      23
+            4  3                      26
+            5  4                      22
+            6  5                      13
+            7  6                      28
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         765.890
+-2 Log L    751.890
+SC          789.048
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept  0                1   -0.9762          0.2033          23.0456      <.0001
+Intercept  1                1    0.0360          0.1868           0.0372      0.8471
+Intercept  2                1    0.4983          0.1891           6.9409      0.0084
+Intercept  3                1    1.0617          0.2011          27.8835      <.0001
+Intercept  4                1    1.6477          0.2224          54.8696      <.0001
+Intercept  5                1    2.1115          0.2473          72.9115      <.0001
+grp        A                1   -0.5250          0.2496           4.4236      0.0354
+
